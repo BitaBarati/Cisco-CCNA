@@ -1022,4 +1022,4 @@ This example combines the main management security controls.
 - [ ] Accounting is configured where required.
 - [ ] Security banners are configured.
 - [ ] NTP synchronization is verified.
-- [ ] Configuration is saved to startup configuration.
+- [ ] Configuration is saved to startup configuration..
