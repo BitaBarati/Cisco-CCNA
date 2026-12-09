@@ -1023,4 +1023,3 @@ This example combines the main management security controls.
 - [ ] Security banners are configured.
 - [ ] NTP synchronization is verified.
 - [ ] Configuration is saved to startup configuration.
-.
